@@ -1,0 +1,49 @@
+@"
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Generated datasets - original transactions.csv is kept
+data/transactions_with_features.csv
+data/transactions_features.parquet
+data/transactions_features_cleaned.parquet
+
+# Logs
+failed_tx_log.json
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Build/cache
+.dist/
+dist/
+build/
+.pytest_cache/
+
+# Temporary
+tempCodeRunnerFile*
+project-tree.txt
+largest-files.txt
+backend-code.txt
+
+# ZIP/backup copies
+*.zip
+UPI fruad/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+"@ | Set-Content ".gitignore"
